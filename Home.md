@@ -1,6 +1,8 @@
-Welcome to the SchifterschnittV4-german wiki!
+Welcome to the SchifterschnittV4-german wiki
 
-Screenshots of the GUI:
+If you understand german, i think the program is pretty self-explanatory.
+
+Here are some screenshots of the GUI:
 
 ![](https://user-images.githubusercontent.com/59643145/72222838-645ee400-3569-11ea-9e54-80472995a41b.png)
 
